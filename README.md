@@ -1,17 +1,19 @@
 # ENAA P4 — SAS Period (Python)
 
-Exercices Python réalisés pendant la période SAS (par blocs progressifs).
+Python exercises completed during the SAS period (organized in progressive blocks).
 
-## Contenu
+> 🇫🇷 [Version française](README.fr.md)
 
-- `block-1/` — bases : variables, entrées/sorties, calculs simples
-- `block-2/` — conditions et logique (notes, tarifs, signes…)
-- `block-3/` — boucles (somme, table de multiplication)
-- `verifier.py` — vérificateur automatique des exercices
+## Contents
+
+- `block-1/` — basics: variables, input/output, simple calculations
+- `block-2/` — conditions and logic (grades, pricing, signs…)
+- `block-3/` — loops (sum, multiplication table)
+- `verifier.py` — automatic exercise checker
 
 ## Usage
 
 ```bash
-python block-1/se_presenter.py   # lancer un exercice
-python verifier.py se_presenter.py   # vérifier un exercice
+python block-1/se_presenter.py   # run an exercise
+python verifier.py se_presenter.py   # check an exercise
 ```
